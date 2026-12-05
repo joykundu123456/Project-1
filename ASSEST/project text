@@ -1,0 +1,371 @@
+# BuildRight Construction Company Website
+## Project Description and Detailed Code Explanation
+
+### 1. Project Introduction
+
+আমি HTML, CSS, Bootstrap এবং JavaScript ব্যবহার করে BuildRight নামে একটি Construction Company Website তৈরি করেছি। এই ওয়েবসাইটটি মূলত একটি Construction Company বা নির্মাণ প্রতিষ্ঠানের জন্য তৈরি করা হয়েছে। এখানে একটি প্রতিষ্ঠানের পরিচিতি, কাজের ধরন, বিভিন্ন সার্ভিস, প্রাইসিং প্ল্যান, কাজের ছবি এবং যোগাযোগের তথ্য সুন্দরভাবে উপস্থাপন করার চেষ্টা করেছি।
+
+ওয়েবসাইটটি তৈরি করার সময় আমি প্রথমে HTML দিয়ে প্রতিটি Section-এর Structure তৈরি করেছি। এরপর CSS ব্যবহার করে ওয়েবসাইটের Design, Color, Font, Spacing এবং বিভিন্ন Element-এর Style পরিবর্তন করেছি। পাশাপাশি Bootstrap ব্যবহার করেছি, যাতে ওয়েবসাইটটি Desktop, Tablet এবং Mobile ফোনে সুন্দরভাবে দেখা যায়।
+
+ওয়েবসাইটের Design করার সময় আমি Dark Background-এর সঙ্গে Blue Color ব্যবহার করেছি। কারণ এই দুইটি Color একসঙ্গে ব্যবহার করলে ওয়েবসাইটটি দেখতে সুন্দর এবং Professional মনে হয়।
+
+### 2. Project Objectives (প্রজেক্ট তৈরির উদ্দেশ্য)
+
+এই ওয়েবসাইটটি তৈরি করার মূল উদ্দেশ্যগুলো হলো:
+
+1. একটি Construction Company-এর জন্য সুন্দর ও আধুনিক Website তৈরি করা।
+2. প্রতিষ্ঠানের পরিচিতি এবং কাজের অভিজ্ঞতা তুলে ধরা।
+3. বিভিন্ন ধরনের সার্ভিস ও Pricing Plan প্রদর্শন করা।
+4. প্রতিষ্ঠানের কাজের ছবি Gallery আকারে দেখানো।
+5. Customer যেন সহজে প্রতিষ্ঠানের সঙ্গে যোগাযোগ করতে পারে, সেই ব্যবস্থা রাখা।
+6. Website-টি যেন বিভিন্ন Device-এ ব্যবহার করা যায়, সেই অনুযায়ী Responsive Design তৈরি করা।
+
+### 3. Technologies Used (যেসব Technology ব্যবহার করেছি)
+
+এই প্রজেক্ট তৈরি করার জন্য আমি কয়েকটি Technology এবং Library ব্যবহার করেছি।
+
+**HTML5**
+
+HTML ব্যবহার করেছি ওয়েবসাইটের মূল Structure তৈরি করার জন্য। যেমন Navbar, Slider, About, Pricing, Gallery, Contact এবং Footer তৈরি করেছি HTML Tag ব্যবহার করে।
+
+**CSS3**
+
+CSS ব্যবহার করেছি ওয়েবসাইটের Design এবং Styling করার জন্য। Background Color, Text Color, Font Size, Margin, Padding, Border, Shadow, Hover Effect এবং Image Size নির্ধারণ করেছি CSS দিয়ে।
+
+**Bootstrap 5**
+
+Bootstrap ব্যবহার করেছি ওয়েবসাইটের Layout এবং Responsive Design তৈরি করার জন্য। বিশেষ করে Navbar, Grid System, Carousel, Button এবং Form তৈরি করতে Bootstrap-এর বিভিন্ন Class ব্যবহার করেছি।
+
+**JavaScript**
+
+JavaScript ব্যবহার করেছি ওয়েবসাইটের Interactive Function পরিচালনার জন্য। Bootstrap-এর Carousel এবং Navbar Toggle-এর মতো Feature কাজ করার জন্য JavaScript প্রয়োজন হয়েছে।
+
+**jQuery**
+
+jQuery ব্যবহার করেছি Counter Animation পরিচালনার জন্য। এটি ব্যবহার করার ফলে অল্প কোডের মাধ্যমে Counter-এর Number Animation চালানো সম্ভব হয়েছে।
+
+**Font Awesome**
+
+Font Awesome ব্যবহার করেছি বিভিন্ন Icon যুক্ত করার জন্য। যেমন Facebook, Instagram, YouTube, LinkedIn, WhatsApp, Location, Phone এবং Email Icon।
+
+**CountMe.js**
+
+এই Plugin ব্যবহার করেছি Counter Section-এ Number Animation তৈরি করার জন্য।
+
+### 4. HTML Document Structure
+
+প্রথমে HTML Document তৈরি করেছি এবং এর মধ্যে `<!DOCTYPE html>` ব্যবহার করেছি। এটি Browser-কে জানায় যে Document-টি HTML5 Version-এ লেখা হয়েছে।
+
+এরপর `<html lang="en">` ব্যবহার করেছি। এখানে English Language নির্ধারণ করা হয়েছে।
+
+`<head>` অংশের মধ্যে নিচের বিষয়গুলো যুক্ত করেছি:
+
+- Character Encoding ঠিক রাখার জন্য `UTF-8` ব্যবহার করেছি।
+- বিভিন্ন Screen Size অনুযায়ী Website Display করার জন্য Viewport Meta Tag ব্যবহার করেছি।
+- Website-এর Title হিসেবে BuildRight দিয়েছি।
+- External CSS File যুক্ত করার জন্য Link Tag ব্যবহার করেছি।
+- Font Awesome, Bootstrap এবং নিজের তৈরি CSS File যুক্ত করেছি।
+
+এরপর `<body>` Tag-এর মধ্যে ওয়েবসাইটের সব দৃশ্যমান Content তৈরি করেছি।
+
+### 5. Navbar Section
+
+ওয়েবসাইটের প্রথম অংশে Navigation Bar তৈরি করেছি। Navbar-এর মাধ্যমে একজন Visitor সহজেই ওয়েবসাইটের বিভিন্ন Section-এ যেতে পারবেন।
+
+এখানে Bootstrap-এর Navbar Component ব্যবহার করেছি।
+
+Navbar-এর মধ্যে প্রথমে একটি Logo এবং Website Name যুক্ত করেছি। Logo যুক্ত করার জন্য Image Tag ব্যবহার করেছি এবং Website Name-এর জন্য Anchor Tag ব্যবহার করেছি।
+
+এরপর পাঁচটি Menu তৈরি করেছি:
+
+- Home
+- About
+- Services
+- Gallery
+- Contact
+
+প্রতিটি Menu-তে Anchor Link ব্যবহার করেছি। যেমন Home Menu-তে `href="#home"` দিয়েছি। এর ফলে Home Menu-তে Click করলে ওয়েবসাইটের Home Section-এ যাওয়া যায়।
+
+Navbar Responsive করার জন্য `navbar-expand-md` ব্যবহার করেছি। এর ফলে Medium এবং বড় Screen-এ Menu স্বাভাবিকভাবে দেখা যায় এবং ছোট Screen-এ Menu Toggle Button-এর মাধ্যমে খোলা যায়।
+
+Mobile Menu তৈরি করার জন্য নিচের Class এবং Attribute ব্যবহার করেছি:
+
+- `navbar-toggler`
+- `data-bs-toggle="collapse"`
+- `data-bs-target="#menu"`
+- `collapse navbar-collapse`
+
+Navbar-এর Design আরও সুন্দর করার জন্য CSS দিয়ে Blue Background, Padding, Box Shadow এবং Hover Effect যুক্ত করেছি।
+
+### 6. Slider Section
+
+Navbar-এর পরেই একটি Image Slider তৈরি করেছি। এই অংশে Construction সম্পর্কিত তিনটি ছবি ব্যবহার করেছি।
+
+Slider তৈরি করার জন্য Bootstrap Carousel Component ব্যবহার করেছি।
+
+প্রতিটি Slide-এর মধ্যে তিনটি বিষয় রেখেছি:
+
+1. Background Image
+2. Heading এবং Description
+3. Button
+
+প্রথম Slide-এর Heading দিয়েছি "Building Strong Foundations"। দ্বিতীয় Slide-এ "Quality You Can Trust" এবং তৃতীয় Slide-এ "Designing Your Dream Space" ব্যবহার করেছি।
+
+প্রতিটি Slide-এ আলাদা Button দিয়েছি। Button-গুলো Contact এবং Services Section-এর সঙ্গে Link করা হয়েছে।
+
+Carousel-এর মধ্যে `carousel-fade` Class ব্যবহার করেছি। এর ফলে এক Slide থেকে অন্য Slide-এ পরিবর্তন হওয়ার সময় Fade Effect দেখা যায়।
+
+`data-bs-ride="carousel"` ব্যবহার করেছি, যাতে Page Load হওয়ার পর Slider স্বয়ংক্রিয়ভাবে চালু হয়।
+
+`data-bs-interval="4000"` ব্যবহার করেছি। এর ফলে প্রতি ৪ সেকেন্ড পরপর Slide পরিবর্তন হয়।
+
+এছাড়া Previous এবং Next Button যুক্ত করেছি, যাতে Visitor নিজের ইচ্ছামতো Slider পরিবর্তন করতে পারেন।
+
+CSS দিয়ে Slider-এর Height 500px নির্ধারণ করেছি। Image-এর Size ঠিক রাখার জন্য `object-fit: cover` এবং Image-এর ওপর Dark Effect দেওয়ার জন্য `opacity: 0.5` ব্যবহার করেছি।
+
+### 7. About Us Section
+
+এই Section-এ প্রতিষ্ঠানের পরিচিতি তুলে ধরেছি।
+
+এখানে Bootstrap Grid System ব্যবহার করে Content-কে দুইটি Column-এ ভাগ করেছি।
+
+প্রথম Column-এ Image Carousel যুক্ত করেছি। সেখানে মোট তিনটি ছবি ব্যবহার করেছি। Bootstrap Carousel-এর সাহায্যে ছবিগুলো স্বয়ংক্রিয়ভাবে পরিবর্তিত হয়।
+
+দ্বিতীয় Column-এ Company সম্পর্কে কিছু লেখা দিয়েছি। এখানে "Who We Are" নামে একটি Heading এবং প্রতিষ্ঠানের পরিচিতিমূলক Paragraph যুক্ত করেছি।
+
+এর নিচে তিনটি গুরুত্বপূর্ণ বিষয় যুক্ত করেছি:
+
+- Quality Service
+- Expert Team
+- 24/7 Support
+
+এই List-এর সামনে Check Mark দেখানোর জন্য CSS-এর `::before` Pseudo-element ব্যবহার করেছি। এর মাধ্যমে প্রতিটি List Item-এর আগে Check Mark যুক্ত করেছি।
+
+CSS দিয়ে Image-এর Width, Height, Border Radius এবং Shadow নির্ধারণ করেছি। পাশাপাশি Text-এর Font Size এবং Color পরিবর্তন করেছি।
+
+### 8. Counter Section
+
+About Section-এর পরে Counter Section তৈরি করেছি। এখানে প্রতিষ্ঠানের কিছু গুরুত্বপূর্ণ সংখ্যা Animated আকারে দেখানোর ব্যবস্থা করেছি।
+
+এই Section-এ মোট চারটি Counter রয়েছে।
+
+1. 1200+ Happy Clients
+2. 85 Projects
+3. 15 Years
+4. 24/7 Support
+
+প্রতিটি Number-এর জন্য আলাদা Span ID ব্যবহার করেছি। যেমন `counter1`, `counter2`, `counter3` এবং `counter4`।
+
+Counter Animation তৈরি করার জন্য jQuery এবং CountMe.js Plugin ব্যবহার করেছি।
+
+আমার JavaScript Code:
+
+```javascript
+$("#counter1").countMe(40, 1);
+$("#counter2").countMe(40, 55);
+$("#counter3").countMe(40, 200);
+$("#counter4").countMe(40, 140);
+```
+
+এখানে প্রতিটি Counter-এর জন্য আলাদা Animation Parameter দিয়েছি।
+
+CSS ব্যবহার করে Counter Section-এর Background Blue করেছি। Number-এর Font Size এবং Font Weight বাড়িয়েছি, যাতে Number-গুলো সহজে চোখে পড়ে।
+
+### 9. Pricing Plans Section
+
+এই Section-এ তিন ধরনের Pricing Plan তৈরি করেছি। একজন Visitor যেন সহজে বিভিন্ন Plan দেখতে পারেন, সেজন্য Card Design ব্যবহার করেছি।
+
+তিনটি Plan হলো:
+
+**Basic Plan – $19/month**
+
+**Standard Plan – $49/month**
+
+**Premium Plan – $99/month**
+
+প্রতিটি Card-এর মধ্যে Plan Name, Price, Feature List এবং Choose Plan Button রেখেছি।
+
+Card তৈরি করার জন্য Bootstrap Grid System ব্যবহার করেছি।
+
+প্রতিটি Card-এর জন্য `col-md-6 col-lg-4` ব্যবহার করেছি। এর ফলে বড় Screen-এ তিনটি Card পাশাপাশি দেখা যায় এবং ছোট Screen-এ Card-এর Layout পরিবর্তিত হয়।
+
+Card-এর Design করার জন্য আলাদা `.plan` CSS Class তৈরি করেছি। এর মধ্যে Background Color, Border, Border Radius, Padding এবং Height নির্ধারণ করেছি।
+
+প্রতিটি Plan-এর Button Contact Section-এর সঙ্গে Link করা হয়েছে।
+
+### 10. Gallery Section
+
+এই Section-এ প্রতিষ্ঠানের বিভিন্ন কাজের ছবি প্রদর্শনের জন্য Gallery তৈরি করেছি।
+
+এখানে মোট আটটি Image ব্যবহার করেছি।
+
+Gallery-এর Layout তৈরি করার জন্য Bootstrap Grid System ব্যবহার করেছি।
+
+প্রতিটি Image-এর জন্য `col-6 col-md-3` Class ব্যবহার করেছি।
+
+এর ফলে:
+
+- Mobile Screen-এ প্রতি Row-তে ২টি Image দেখা যায়।
+- Medium এবং বড় Screen-এ প্রতি Row-তে ৪টি Image দেখা যায়।
+
+Image-এর Width ঠিক রাখার জন্য `width: 100%` এবং Image-এর মধ্যে Crop বা Stretch সমস্যা কমানোর জন্য `object-fit: cover` ব্যবহার করেছি।
+
+এছাড়া CSS-এর `transition` এবং `transform: scale()` ব্যবহার করে Hover Zoom Effect তৈরি করেছি।
+
+যখন Mouse কোনো ছবির ওপর নেওয়া হয়, তখন ছবিটি একটু বড় হয়ে যায়। এর ফলে Gallery দেখতে আরও আকর্ষণীয় হয়।
+
+### 11. Contact Section
+
+ওয়েবসাইটের Contact Section তৈরি করেছি, যাতে Visitor সহজেই প্রতিষ্ঠানের সঙ্গে যোগাযোগের তথ্য পেতে পারেন।
+
+এই Section-কে Bootstrap Grid System ব্যবহার করে দুইটি Column-এ ভাগ করেছি।
+
+**প্রথম Column – Contact Form**
+
+এখানে একটি HTML Form তৈরি করেছি।
+
+Form-এর মধ্যে চারটি Input Field রয়েছে:
+
+- Your Name
+- Your Email
+- Subject
+- Message
+
+Name, Email এবং Message Field-এ `required` Attribute ব্যবহার করেছি। এর ফলে এই Field-গুলো খালি রেখে Form Submit করার চেষ্টা করলে Browser Validation দেখায়।
+
+Form-এর নিচে Send Message Button রেখেছি।
+
+Form-এর Input Design করার জন্য Bootstrap-এর `form-control` Class ব্যবহার করেছি। পাশাপাশি CSS দিয়ে Background Color, Border, Padding, Border Radius এবং Focus Effect পরিবর্তন করেছি।
+
+**দ্বিতীয় Column – Contact Information**
+
+এখানে প্রতিষ্ঠানের Address, Phone Number এবং Email Address যুক্ত করেছি।
+
+Icon ব্যবহার করার জন্য Font Awesome ব্যবহার করেছি।
+
+এর নিচে Google Maps যুক্ত করেছি। Map দেখানোর জন্য HTML-এর `iframe` Tag ব্যবহার করেছি।
+
+Google Maps-এর Embed Link iframe-এর `src` Attribute-এর মধ্যে দিয়েছি। এর ফলে Visitor Website-এর মধ্যেই Map দেখতে পারেন।
+
+### 12. Footer Section
+
+ওয়েবসাইটের একদম নিচে Footer তৈরি করেছি।
+
+Footer-কে Bootstrap Grid System ব্যবহার করে চারটি Column-এ ভাগ করেছি।
+
+**প্রথম Column:** Company Logo, Name এবং Description যুক্ত করেছি।
+
+**দ্বিতীয় Column:** Quick Links হিসেবে Home, About, Gallery এবং Contact যুক্ত করেছি।
+
+**তৃতীয় Column:** Services হিসেবে Construction, Renovation এবং Interior Design যুক্ত করেছি।
+
+**চতুর্থ Column:** Social Media Icon যুক্ত করেছি।
+
+Social Media Icon-এর জন্য Font Awesome ব্যবহার করেছি। Facebook, Instagram, YouTube, LinkedIn এবং WhatsApp-এর Link দিয়েছি।
+
+Footer-এর একদম নিচে Copyright Text যুক্ত করেছি।
+
+CSS দিয়ে Footer-এর Background কালো করেছি এবং Text ও Social Icon-এর Color নির্ধারণ করেছি। Social Icon-এর ওপর Mouse নিলে Background Color পরিবর্তন হয় এবং Icon সামান্য উপরের দিকে ওঠে।
+
+### 13. CSS Styling Explanation
+
+ওয়েবসাইটের Design তৈরি করার জন্য আমি আলাদা `style.css` File ব্যবহার করেছি।
+
+CSS File-এর শুরুতে Universal Selector ব্যবহার করেছি।
+
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+```
+
+এর মাধ্যমে Browser-এর Default Margin এবং Padding Reset করেছি। `box-sizing: border-box` ব্যবহার করার ফলে Element-এর Width এবং Height হিসাব করা সহজ হয়েছে।
+
+Body-এর জন্য Dark Background এবং White Text ব্যবহার করেছি।
+
+Navbar-এর Background Blue করেছি এবং Box Shadow ব্যবহার করেছি।
+
+প্রতিটি Section-এর জন্য প্রয়োজন অনুযায়ী Margin এবং Padding দিয়েছি।
+
+Image-এর Size ঠিক রাখার জন্য Width, Height এবং Object-fit ব্যবহার করেছি।
+
+Card-এর Design সুন্দর করার জন্য Border, Border Radius এবং Background Color ব্যবহার করেছি।
+
+Gallery এবং Social Icon-এ Hover Effect দিয়েছি।
+
+Contact Form-এর Focus অবস্থায় Border Color পরিবর্তন করেছি।
+
+এভাবে প্রতিটি Section-এর জন্য আলাদা CSS Class ব্যবহার করে সম্পূর্ণ ওয়েবসাইটের Design তৈরি করেছি।
+
+### 14. Responsive Design
+
+ওয়েবসাইটটি শুধু Computer-এর জন্য তৈরি করিনি। Mobile এবং Tablet-এও যেন ভালোভাবে দেখা যায়, সেদিকে খেয়াল রেখেছি।
+
+এর জন্য Bootstrap-এর Responsive Grid System ব্যবহার করেছি।
+
+উদাহরণ হিসেবে:
+
+`col-6 col-md-3`
+
+এই Class ব্যবহার করার ফলে Mobile Screen-এ Column-এর Width ৫০% থাকে এবং Medium বা বড় Screen-এ ২৫% হয়।
+
+Navbar-এর জন্য `navbar-expand-md` ব্যবহার করেছি। এর ফলে ছোট Screen-এ Menu Toggle Button দেখা যায়।
+
+About এবং Contact Section-এ `col-lg-6` ব্যবহার করেছি, যাতে বড় Screen-এ দুইটি Column পাশাপাশি থাকে এবং ছোট Screen-এ একটির নিচে আরেকটি আসে।
+
+### 15. External Files and Folder Management
+
+প্রজেক্টের ফাইলগুলো আলাদা Folder-এ রেখেছি, যাতে প্রয়োজন অনুযায়ী সহজে খুঁজে পাওয়া যায়।
+
+আমার Project Folder Structure:
+
+```text
+BuildRight/
+|
+| index.html
+│
+|----- ASSEST/
+│   │
+│   |-----css/
+│   │   ├── all.min.css
+│   │   ├── qc.slider.css
+│   │   ├── bootstrap.css
+│   │   └── style.css
+│   │
+│   |---- js/
+│       |--- jquery-4.0.0.min.js
+│       |--- qcslider.jquery.js
+│       |--- countMe.min.js
+│       |--- all.min.js
+│       |---- bootstrap.bundle.min.js
+│       |---- script.js
+│
+|---- img/
+    |--- logo 2.avif
+    |--- slide 1.avif
+    |--- slide 2.avif
+    |--- slide 3.avif
+    |--- Other Images
+
+
+HTML File-এর মধ্যে Link Tag ব্যবহার করে CSS File এবং Script Tag ব্যবহার করে JavaScript File যুক্ত করেছি।
+
+এতে HTML, CSS, JavaScript এবং Image আলাদা রাখা সম্ভব হয়েছে। ফলে প্রজেক্টের কাজ করা এবং ভবিষ্যতে পরিবর্তন করা সহজ হয়।
+
+### 16. Conclusion
+
+এই BuildRight Website তৈরি করার মাধ্যমে আমি HTML, CSS এবং Bootstrap ব্যবহার করে একটি সম্পূর্ণ Website-এর Structure ও Design তৈরি করার অভিজ্ঞতা অর্জন করেছি।
+
+আমি প্রথমে HTML দিয়ে ওয়েবসাইটের বিভিন্ন Section তৈরি করেছি। এরপর CSS দিয়ে প্রতিটি Section-এর Design করেছি। Bootstrap ব্যবহার করে Responsive Navbar, Carousel, Grid System, Button এবং Form তৈরি করেছি।
+
+এছাড়া jQuery এবং CountMe.js ব্যবহার করে Animated Counter তৈরি করেছি। Font Awesome ব্যবহার করে বিভিন্ন Icon যুক্ত করেছি এবং Google Maps iframe ব্যবহার করে Contact Section-এ Map যুক্ত করেছি।
+
+সব মিলিয়ে আমি চেষ্টা করেছি একটি Construction Company-এর জন্য সুন্দর, সহজে ব্যবহারযোগ্য এবং Responsive Website তৈরি করতে।
+
+**Project Name: BuildRight**
+
+**Project Type: Construction Company Website**
+
+**Developed Using: HTML5, CSS3, Bootstrap 5, JavaScript, jQuery and Font Awesome**

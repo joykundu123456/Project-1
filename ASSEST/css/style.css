@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(34, 34, 34);
+    color: white;
+}
+/* navbar starts */
+.navbar {
+    background: rgb(8, 108, 223);
+    padding: 10px;
+    border-radius: 0px 0px 5px 5px;
+    box-shadow: 2px 5px 20px white;
+    margin-bottom: 10px;
+
+
+
+
+}
+.navbar-brand {
+    color: white;
+    font-weight: 900;
+    font-size: 25px;
+}
+.nav-link {
+    color: white;
+    padding: 5px 10px;
+    font-weight: 700;
+
+}
+.nav-link:hover{
+    color: rgb(243, 227, 227);
+    background: rgb(6, 128, 243);
+    border-radius: 10px 15px 10px 15px;
+
+    
+}
+
+.logo img{
+    width: 70px;
+    
+
+}
+
+/* slider */
+.carousel-item{
+    height: 500px;
+    background: black;
+}
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5;
+
+}
+.carousel-item::after{
+    position: absolute;
+    background: black;
+}
+.carousel-caption{
+    top: 30%;
+    
+    bottom: 250px;
+
+}
+.carousel-caption h1{
+    font-weight: 800;
+    font-size: 40px;
+
+}
+.btn{
+    background: rgb(11, 64, 236);
+    color: white;
+}
+/* about */
+#about{
+    margin-top: 40px;
+}
+.about-slide{
+    margin-top: 20px;
+    width:500px;
+    height: 500px;
+    object-fit: cover;
+    background: gray;
+    border-radius: 20px;
+    box-shadow: 2px 5px 15px;
+}
+
+
+.about-ul { padding: 0;
+     color: #3b82f6;
+     list-style: none; 
+ }
+.about-ul li::before {
+     content: "\2714";
+      margin-right:15px; 
+}
+.about-text h3{
+    font-size: 50px;
+}
+.about-text {
+    font-size: 20px;
+}
+
+/* counter */
+.counter-section {
+    background-color: #2f7cf6; 
+    padding: 60px 0;
+    color: white;
+    margin-top: 35px;
+    margin-bottom: 35px;
+
+}
+
+.box h2 {
+    font-size: 35px;
+
+    font-weight: 750;
+    margin-bottom: 5px;
+    line-height: 1.2;
+    margin-left: 55px;
+}
+
+.box p {
+    font-size: 15px;
+    margin: 0;
+    color: #e2e8f0;
+    font-weight: 400;
+    margin-left: 55px;
+}
+/* pricing */
+.title{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.plan{
+    height: 100%;
+    background: rgb(29, 25, 25);
+    border: 1px solid rgb(173, 169, 169);
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 400px;
+    max-height: 400px;
+    
+}
+.plan h4 {
+     font-weight: 700; 
+}
+.price { 
+    font-size: 35px; 
+    font-weight: 700; 
+    margin-bottom: 15px; 
+}
+/* galarry */
+.gallery-img { 
+    cursor: pointer; 
+}
+  .gallery-img img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: transform .4s; 
+    border-radius: 5px;
+}
+  .gallery-img:hover img {
+     transform: scale(1.08);
+     border-radius: 15px;
+      
+    }
+    /* contact */
+  .form-control { background: #2b2c3a;
+    color: #fff; 
+    border: 1px solid rgba(255,255,255,.6);
+    border-radius: 10px; 
+    padding: 15px; 
+    margin-bottom: 15px; 
+}
+  .form-control::placeholder {
+     color: rgba(247, 242, 242, 0.5); 
+}
+  .form-control:focus {
+    background: #2b2c3a; 
+    color: #fff; 
+    border-color: #3b82f6;
+      
+    box-shadow: none; 
+    }
+  .information { 
+    list-style: none; 
+    padding: 2px; 
+    font-size: 22px; 
+}
+  .information li { 
+    margin-bottom: 15px; 
+}
+
+.contact-map iframe{
+    margin-top: 25px;
+    width:400px ;
+    height: 200px;
+    border-radius: 15px;
+    box-shadow: 2px 5px 15px;
+}
+
+
+/* footer */
+  footer { 
+    background: #111; 
+    padding: 25px;
+    margin-top: 25px;
+ }
+  footer h5 { 
+    font-weight: 700; 
+    margin-bottom: 15px; }
+  footer ul { 
+    list-style: none; 
+    padding: 1px;
+  }
+  footer ul a, footer p { 
+    color: rgba(255,255,255,.65);
+     text-decoration: none; 
+}
+  footer ul a:hover {
+     color: #3b82f6; 
+}
+  .social a { 
+    display: inline-flex; 
+    width: 40px; height: 40px; 
+    align-items: center; 
+    justify-content: center; 
+    border-radius: 50%; 
+    background: #26272f; 
+    color: #fff; 
+    margin: 5px; 
+    transition: .25s; 
+}
+  .social a:hover { 
+    background: #3b82f6; 
+    transform: translateY(-3px); 
+}
+  .copy { 
+    color: rgba(255,255,255,.45);
+     font-size: 14px; 
+     margin-top: 25px;
+ }
+ .footerlogo{
+    display: flex;
+ }
+ 
+.footerlogo img{
+    width: 50px;
+}
+ 
+  
+ 
+ 
