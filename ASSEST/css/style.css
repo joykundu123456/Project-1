@@ -85,7 +85,7 @@ body{
     height: 400px;
     overflow: hidden;
     border-radius: 20px;
-    box-shadow: 2px 5px 15px rgba(0,0,0,0.5);
+    box-shadow: 2px 5px 15px rgba(255, 254, 254, 0.5);
 }
 
 .about-slide .carousel-item {
@@ -218,7 +218,7 @@ body{
     height: 250px;
     border: 0;
     border-radius: 15px;
-    box-shadow: 2px 5px 15px rgba(0,0,0,0.5);
+    box-shadow: 2px 5px 15px rgba(252, 251, 251, 0.5);
 }
 
 
