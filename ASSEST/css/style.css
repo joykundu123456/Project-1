@@ -155,7 +155,28 @@ body{
     padding: 20px;
     max-width: 400px;
     max-height: 400px;
-    
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.plan:hover {
+    background: #086cdf;
+    color: white;
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(8, 108, 223, 0.4);
+}
+
+.plan:hover h3,
+.plan:hover h2,
+.plan:hover p,
+.plan:hover li {
+    color: white;
+}
+
+.plan:hover a {
+    background: white;
+    color: #086cdf;
+    border-color: white;
 }
 .plan h4 {
      font-weight: 700; 
